@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  min-width: 400px;
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  background-attachment: fixed;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #6770f1;
+  border-radius: 6px; /* Rounded corners */
+  margin-bottom: 4px;
+  background-color: transparent;
+  color: white;
+}
+
+input:focus, button:focus {
+  outline: none; /* Removes the white/green default box */
+  border: 1px solid #6770f1;
+}
+
+button {
+  background: #6770f1;
+  color: white;
+  padding: 10px 20px;
+  border: 1px solid #6770f1;
+  border-radius: 6px; /* Rounded corners */
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+button:active {
+  transform: scale(0.98); /* Tiny click effect */
+}
+
+#delete-btn {
+  background: transparent;
+  color: #6770f1;
+}
+
+ul {
+  margin-top: 0px;
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between; /* Pushes link and trash icon apart */
+  align-items: center;
+  padding: 5px 0;
+  border-bottom: 1px solid #3c3c5a; /* Adds a subtle divider line */
+}
+
+.delete-item-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+.delete-item-btn:hover {
+  transform: scale(1.2); /* Small pop effect when you hover */
+}
+
+/* --- RGB CPU HOVER EFFECT --- */
+@keyframes rgb-cycle {
+  0%   { color: #ff0000; text-shadow: 0 0 8px #ff0000; }
+  20%  { color: #ffa500; text-shadow: 0 0 8px #ffa500; }
+  40%  { color: #ffff00; text-shadow: 0 0 8px #ffff00; }
+  60%  { color: #00ff00; text-shadow: 0 0 8px #00ff00; }
+  80%  { color: #0000ff; text-shadow: 0 0 8px #0000ff; }
+  100% { color: #ff0000; text-shadow: 0 0 8px #ff0000; }
+}
+
+a {
+    display: block;
+    width: 350px; /* Or whatever fits your popup */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* This adds the "..." at the end */
+    color: #6770f1;
+    text-decoration: none;
+}
+
+a:hover {
+  animation: rgb-cycle 1.5s linear infinite;
+  font-weight: bold;
+}
