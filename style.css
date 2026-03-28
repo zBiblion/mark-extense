@@ -56,7 +56,13 @@ li {
   padding: 5px 0;
   border-bottom: 1px solid #3c3c5a; /* Adds a subtle divider line */
 }
-
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: rgb(147, 123, 255);
+  font-weight: bold;
+}
 .delete-item-btn {
   background: none;
   border: none;
